@@ -1,1 +1,1 @@
-Welcome to the failsafe wiki!
+1. Check announcement posts from <a href="https://medium.com/failsafe">Medium blog</a>
