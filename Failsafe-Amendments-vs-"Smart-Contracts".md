@@ -56,9 +56,9 @@ Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governanc
 
 # Conclusion
 
-In theory, VM for executing arbitrary programs is a win as it supports just about any use case. In practice, however, as we've seen **there is very few use cases that people actually need** (absolute majority of contracts in eth are ERC 20 tokens - something amendments could add natively much more effectively). 
+In theory, VM for executing arbitrary programs supports just about any use case. In practice, however, as we've seen **there is very few use cases that people actually need** (absolute majority of contracts in eth are ERC 20 tokens - something amendments could add natively much more effectively). 
 
-**It's also true that we cannot foreseen all the use cases right now**, so that's why complete set-in-stone of Bitcoin will let us down over time - looking at Lightning Network you can see a terrible complexity for something that could just be added natively to the blockchain itself.
+**It's also true that we cannot foresee all the use cases right now**, so that's why complete set-in-stone of Bitcoin will let us down over time - looking at Lightning Network you can see a terrible complexity for something that could just be added natively to the blockchain itself.
 
 Amendments provide us with right trade-off between usability, flexibility and decentralization. Self amendable blockchains will lead the competition for next decade, simply because there's not enough engineering power behind virtualized contracts.
 
