@@ -38,10 +38,14 @@ This 10 blocks delay also cannot be any smaller, since it's important to give a 
 
 The only quick fix solution to this problem is to send small eg $1 unlocked payments all the way to Bob, and see if they return S, then do another $1 payment. This means you can lose as little as $1 but you don't risk waiting for 30 blocks to ensure Bob won't publish their proof into blockchain around 9th block. 
 
+However, for larger payments you would need to do as many full roundtrips sender-receiver as many chunks in a transfer. For $10k transfer $10 chunk it would take 1000 roundtrips. Even with low latency at 20ms it would take 20 seconds to finish the whole transfer. You can try to raise the chunk size to $100 but then you allow the hub to steal $100 which is for most people sizeable amount of money, and have plausible deniability. 
 
-Any ideas how to keep it trustless but avoid denial of service?
+Since there is no legal practice around blockchains, **there's nothing to stop bad behavior from stealing since they know there is no punishment and no way to prove the chunk was stolen.**
 
 
+## Hybrid
+
+We are planning to send all transfers below specific amounts (eg $1000) in low value trusted chunks, and bigger ones via hashlocks (not implemented yet)
 
 
 
