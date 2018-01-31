@@ -14,9 +14,9 @@ With EVM you was supposed to be able to run same node software forever, because 
 
 **It didn't come out this way.** Ethereum is being hardforked regularly, which diminishes the idea of EVM and its set-in-stone design. Hardfork requires massive cooperation off-chain, requires "weak subjectivity" as they call it, and ends up with just installing whatever is being uploaded to URL at `https://github.com/ethereum/go-ethereum`.
 
-It would be considered real if people downloaded geth in 2015 and never updated ever since. As long as the system requires outside tweaks, new opcodes or new gas estimations (they had DoS-like bug due to gas calculations) - it is basically same governance in disguise. 
+**EVM would be considered properly implemented and "real" if people downloaded geth in 2015 and never updated ever since**. As long as the system requires outside tweaks, new opcodes or new gas estimations (they had DoS-like bug due to gas calculations) - it is basically cheating and **same governance in disguise**.
 
-On top of that the EVM itself is very hard to use, all high level languages are immature with bugs ranging from <a href="https://medium.com/@homakov/make-ethereum-blockchain-again-ef73c5b86582">trivial race conditions</a> to library method visibility (parity bugs) - something you just don't get in languages with proven track records, because that would be too easy to catch just by looked at the code.
+On top of that the EVM itself is very hard to use, all high level languages are immature with bugs ranging from <a href="https://medium.com/@homakov/make-ethereum-blockchain-again-ef73c5b86582">trivial race conditions</a> to library method visibility (parity bugs) - something you just don't get in languages with proven track records, because that would be too easy to catch just by looked at the code. **That will/can be improved over time, but not any time soon**
 
 # Amendments
 
