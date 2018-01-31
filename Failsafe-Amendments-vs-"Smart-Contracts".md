@@ -28,6 +28,10 @@ Any user can propose a change in platform formatted as: description in text, cod
 
 After that there's a voting period for days/weeks when validators can place votes on this proposal (yes/no). When the time comes blockchain looks at approval rate, and if it's over `K.supermajority` the code is executed with `eval` and the patch is merged with `patch`. The node is reloaded, and now the functionality is provided natively.
 
+Articles (by <a href="http://vitalik.ca/general/2017/12/17/voting.html">Vitalik</a>, <a href="https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca">Vlad</a>) from eth against onchain governance should be taken with grain of salt, as they are obviously biased against amendments as it is a superior solution over smart contracts (at least for foreseeable future). They also pretend that Proof-of-Stake is the only consensus and way to do onchain governance, which is clearly not (Failsafe uses proof of identity).
+
+Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governance-programming-our-future-c3bfe30f2d74">visionary post by Fred</a> who's not so invested in smart contracts.
+
 # Pros of Amendments
 
 * amendments cover 99% of blockchain usecases. Validators only merge common valid use cases, **but they will not merge one-off toys w/o value like cryptokitties**
