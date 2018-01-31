@@ -50,7 +50,9 @@ Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governanc
 
 # Pros of Smart Contracts
 
-* No need to get approval from validators for your "generic" use case. If your use case is very unique you still can code it and just submit for everyone to execute.
+* No need to get approval from validators for your "generic" use case. If your use case is very unique you still can code it and just submit for everyone to execute. 
+
+* No need to wait for delay period as well - you just do contract creation, and it's ready to use
 
 # Conclusion
 
@@ -63,3 +65,5 @@ Amendments provide us with right trade-off between usability, flexibility and de
 If we see **ethereum not breaking consensus (hard forking) for 5 years in a row only then** we can claim smart contracts as a successfully implemented idea (given they also fix the tooling and make it easier to write code for EVM).
 
 Amendments are great for short-term (<10 years) and smart contracts can flourish in 10+ years at best. The coolest thing about amendments though is that a winning "smart contracts system" can simply be added via an amendment eventually. So we aim to be a Shang Tsung of blockchains, a shapeshifter who takes the best from others.
+
+Smart contracts are good for showcasing and as a playground for things like Cryptokitties, but for production usage people would eventually take a successful smart contract use case and implement it natively into an amendment.
