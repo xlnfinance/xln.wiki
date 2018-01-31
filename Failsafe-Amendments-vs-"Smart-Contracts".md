@@ -46,6 +46,8 @@ Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governanc
 
 * you can add functionality smart contracts are simply not capable off: delayed jobs, adjusting blocksize/tax/tx format dynamically etc. Eg with state channels: in eth you need to explicitly withdraw the money and spend extra onchain tx, in Failsafe it is a `delayed` record in database that acts as a `crontab` that automatically withdraws your money if no disputing delta proof has been shown by the counterparty.
 
+* explicit gas estimation - each method can be priced manually with eg `takeTax(inputs * K.input_price)`, which is more lightweight than counting gas step by step in EVM.
+
 # Pros of Smart Contracts
 
 * No need to get approval from validators for your "generic" use case. If your use case is very unique you still can code it and just submit for everyone to execute.
