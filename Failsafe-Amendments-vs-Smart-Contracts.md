@@ -6,15 +6,15 @@ This is what Wikipedia says about smart contracts. However, the contract is "A c
 
 Which leads to the fact that **smart contract is neither smart nor contract**.
 
-So what it really is? It is a **deterministic sandboxed program** which is executed on all machines to achieve same state as everyone else's. Most likely it's a bytecode handled by a virtual machine such as EVM. 
+So what it really is? It is a **deterministic sandboxed program** which is executed on all machines to achieve same state as everyone else's. Most likely it's a bytecode handled by a virtual machine such as the EVM. 
 
-EVM claims to be Turing complete, so you can code a lot more different scenarios than with bitcoin scripts for example (which is very limited in opcodes and tooling). EVM is created in response to the fact that **you cannot add new functionality to bitcoin because there's no onchain governance or pretty much any governance at all. Design is "set in stone".**
+The EVM claims to be Turing complete, so you can code a lot more different scenarios than with bitcoin scripts for example (which is very limited in opcodes and tooling). The EVM is created in response to the fact that **you cannot add new functionality to bitcoin because there's no onchain governance or pretty much any governance at all. Design is "set in stone".**
 
-With EVM you was supposed to be able to run same node software forever, because all the new EVM bytecode programs can be run by it, be it news feed, voting platform, a game or anything. 
+With the EVM you was supposed to be able to run same node software forever, because all the new EVM bytecode programs can be run by it, be it news feed, voting platform, a game or anything. 
 
-**It didn't come out this way.** Ethereum is being hardforked regularly, which diminishes the idea of EVM and its set-in-stone design. Hardfork requires massive cooperation off-chain, requires "weak subjectivity" as they call it, and ends up with just installing whatever is being uploaded to URL at `https://github.com/ethereum/go-ethereum`.
+**It didn't come out this way.** Ethereum is being hardforked regularly, which diminishes the idea of the EVM and its set-in-stone design. Hardfork requires massive cooperation off-chain, requires "weak subjectivity" as they call it, and ends up with just installing whatever is being uploaded to this URL `https://github.com/ethereum/go-ethereum`.
 
-**EVM would be considered properly implemented and "real" if people downloaded geth in 2015 and never updated ever since**. As long as the system requires outside tweaks, new opcodes or new gas estimations (they had DoS-like bug due to gas calculations) - it is basically cheating and **same governance in disguise**.
+**The EVM would be considered properly implemented and "real" if people downloaded geth in 2015 and never updated ever since**. As long as the system requires outside tweaks, new opcodes or new gas estimations (they had DoS-like bug due to gas calculations) - it is basically cheating and **same governance in disguise**.
 
 On top of that the EVM itself is very hard to use, all high level languages are immature with bugs ranging from <a href="https://medium.com/@homakov/make-ethereum-blockchain-again-ef73c5b86582">trivial race conditions</a> to library method visibility (parity bugs) - something you just don't get in languages with proven track records, because that would be too easy to catch just by looked at the code. **That will/can be improved over time, but not any time soon**
 
@@ -46,7 +46,7 @@ Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governanc
 
 * you can add functionality smart contracts are simply not capable off: delayed jobs, adjusting blocksize/tax/tx format dynamically etc. Eg with state channels: in eth you need to explicitly withdraw the money and spend extra onchain tx, in Failsafe it is a `delayed` record in database that acts as a `crontab` that automatically withdraws your money if no disputing delta proof has been shown by the counterparty.
 
-* explicit gas estimation - each method can be priced manually with eg `takeTax(inputs * K.input_price)`, which is more lightweight than counting gas step by step in EVM.
+* explicit gas estimation - each method can be priced manually with eg `takeTax(inputs * K.input_price)`, which is more lightweight than counting gas step by step in the EVM.
 
 # Pros of Smart Contracts
 
@@ -56,13 +56,13 @@ Instead check out more <a href="https://medium.com/@FEhrsam/blockchain-governanc
 
 # Conclusion
 
-In theory, VM for executing arbitrary programs supports just about any use case. In practice, however, as we've seen **there is very few use cases that people actually need** (absolute majority of contracts in eth are ERC 20 tokens - something amendments could add natively much more effectively). 
+In theory, using the VM for executing arbitrary programs supports just about any use case. In practice, however, as we've seen there are **very few use cases that people actually need** (absolute majority of contracts in eth are ERC 20 tokens - something amendments could add natively much more efficiently). 
 
-**It's also true that we cannot foresee all the use cases right now**, so that's why complete set-in-stone of Bitcoin will let us down over time - looking at Lightning Network you can see a terrible complexity for something that could just be added natively to the blockchain itself.
+**It's also true that we cannot foresee all the use cases right now**, so that's why complete set-in-stone of Bitcoin has let us down over time - looking at Lightning Network you can see **a terrible complexity** for something that could just be added natively to the blockchain itself (in Failsafe the 2nd and 1st layer are tailored to each other)
 
 Amendments provide us with right trade-off between usability, flexibility and decentralization. Self amendable blockchains will lead the competition for next decade, simply because there's not enough engineering power behind virtualized contracts.
 
-If we see **ethereum not breaking consensus (hard forking) for 5 years in a row only then** we can claim smart contracts as a successfully implemented idea (given they also fix the tooling and make it easier to write code for EVM).
+If we see **ethereum not breaking consensus (hard forking) for 5 years in a row only then** we can claim smart contracts as a successfully implemented idea (given they also fix the tooling and make it easier to write code for the EVM).
 
 Amendments are great for short-term (<10 years) and smart contracts can flourish in 10+ years at best. The coolest thing about amendments though is that a winning "smart contracts system" can simply be added via an amendment eventually. So we aim to be a Shang Tsung of blockchains, a shapeshifter who takes the best from others.
 
