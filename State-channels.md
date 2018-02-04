@@ -9,14 +9,24 @@ These two parties we are talking about are user-hub relationships (in hub-hub re
 Let's define State as JSON object:
 
 ```
-[counterparty, // user specific - pubkey of other party in channel
+[
+methodMap('delta'), 
+counterparty, // user specific - pubkey of other party in channel
+
 nonce, // increase version of this state
-asset, // numerical ID of asset you transact in. 0 for FSD
-delta, // signed integer, offchain delta applied to onchain insurance
-[ //hashlocks (0 or more) in format: 
-  //transition of delta (signed int), 32b hash to be unlocked with secret, and expiration timestamp
-  [delta, hashlock, ext],
-  [delta2, hashlock2, ext2],
+
+[ // assets array
+  [asset, // numerical ID of asset you transact in. 0 for FSD
+  base_delta, // signed integer, offchain delta applied to onchain insurance
+  [ //hashlocks (0 or more) in format: 
+    //transition of delta (signed int), 32b hash to be unlocked with secret, and expiration timestamp
+    [delta, hashlock, ext],
+    [delta2, hashlock2, ext2],
+  ]],
+
+  [asset2, // another asset ID eg FSB
+  base_delta2, 
+  [ //hashlocks2...]],
 ]
 ```
 
