@@ -37,4 +37,17 @@ That leads to a lot of unnecessary overhead. So in this system we are going to a
 
 ## 2. Sending to a channel
 
+Technically channels are many-to-many relationships between two arbitrary users in the database. However, most of the time one of those users would be a hub. 
+
+So let's say Alice wants to transfer money off-chain through a Hub. She would have to use an output with `[10, AliceId, HubId, 0]` - this means deposit to Alice's part of a channel with Hub. We're going to refer to channels as alice@hub. It's also possible to deposit to hub@alice - that's how hubs rebalance their users. First part denotes user you want to deposit insurance to and second is their partner.
+
+| Left | Right | Insurance | Ondelta
+| --- | ---|---|---|
+| Alice | Hub |10 |10|
+
+As you can see there is Left and Right users. Left user is the one with lower numerically (Buffer.compare) pubkey.
+
+`Insurance` is like a balance between two users that they can move between each other off-chain.
+
+Finally, another new field is `ondelta`. 
 
