@@ -1,1 +1,7 @@
-1. Check announcement posts from <a href="https://medium.com/failsafe">Medium blog</a>
+Vision posts at <a href="https://medium.com/failsafe">Medium blog</a>
+
+1. Sending to standalone account
+
+| Alice | 10
+| Bob | 0
+-----
