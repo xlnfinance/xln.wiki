@@ -56,7 +56,7 @@ Finally, another new field is `ondelta`.
 
 3. Uninsured balance 
 
-
+```
 Alice -> Hub -> Bob
 ============|  H ===|  $
 =========|===  H |===  
@@ -74,6 +74,6 @@ Alice -> Hub -> Bob
 ===|=========  H |---------  
 ===|           H |=========  $
 |===           H |=========---  
-
+```
 
 
