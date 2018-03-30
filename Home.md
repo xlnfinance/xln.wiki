@@ -1,22 +1,29 @@
 Other posts at <a href="https://medium.com/failsafe">Medium blog</a>
 
-Diving into Fair layer
+# Diving into Fair Layer
 
-1. Understanding the Trust Problem
+## 1. Understanding the Trust Problem
 
-2. Building Basic Distributed Ledger 
+Central authorities are bad.
 
-3. Going Off-chain with Simple Payment Channel
+## 2. Building Basic Distributed Ledger 
 
-4. Network of Payment Channels
+Tendermint PoS.
 
-5. Hashlocks
+## 3. Going Off-chain with Simple Payment Channel
 
-6. Fixing Liquidity with Credit Lines
 
-6. Mutual Withdrawal and Optimized Rebalances 
+
+## 4. Network of Payment Channels
+
+## 5. Hashlocks
+
+## 6. Fixing Liquidity with Credit Lines
+
+## 7. Mutual Withdrawal and Optimized Rebalances 
 
 7. Reducing Risks Techniques
+
 
 
 
