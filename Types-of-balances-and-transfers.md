@@ -12,19 +12,25 @@ Very expensive and slow to send: always requires an onchain transaction and indu
 
 ## Insured Balance (in channel)
 
-**Security: Very High** but there are few rare corner-cases when you might lose money: when you are offline for long time, the watchtowers fail to broadcast fraud proof and/or validator majority works against you. Other than that security of insured balance is equivalent to security of onchain balance.
+**Security: Very High** 
 
-**Usability: Medium** you can only receive into insured balance if there's charged capacity towards you from the hub, i.e. if you just "spent" on something. Otherwise money will arrive to uninsured balance and will be rebalanced at some point in the future. 
+There are few rare corner-cases when you might lose money: when you are offline for long time, the watchtowers fail to broadcast fraud proof and/or validator majority works against you. Other than that security of insured balance is equivalent to security of onchain balance.
+
+**Usability: Medium** 
+
+You can only receive into insured balance if there's charged capacity towards you from the hub, i.e. if you just "spent" on something. Otherwise money will arrive to uninsured balance and will be rebalanced at some point in the future. 
 
 Can be sent/received instantly through the hub. Requires a signature generated on your device (must be online to send)
 
 ## Uninsured Balance (in channel)
 
-**Security: Medium**. 
+**Security: Medium**
 
 This is an extension we added to Lightning Network model - simply the ability for delta to go beyond the capacity (insurance). Just like the insured one this balance is singed and can be enforced onchain, however if the counterparty is insolvent/compromised and there are simply no assets to return you, you might lose your money. Uninsured balance is a lot more secure than just a custodian balance thanks to enforceability - there's no way to censor **just you, its security is binary** - either the hub **stops serving all channels** and exit scams (losing on all offchain fees for years to come) or the money will be returned to you no matter what. Still, it's recommended to keep most of the money in onchain or insured balance.
 
-**Usability: High** you can receive any amount of money from the hub by setting as high credit limit as possible. But it's strongly recommended to keep a sane credit limit $1-100k and have proper risk management. 
+**Usability: High** 
+
+You can receive any amount of money from the hub by setting as high credit limit as possible. But it's strongly recommended to keep a sane credit limit $1-100k and have proper risk management. 
 
 Can be sent/received instantly through the hub. Requires a signature generated on your device (must be online to send)
 
@@ -44,21 +50,21 @@ Our hubs **may** support custodian balance at some point just to be compatible w
 
 By a money transfer we mean any method to increase total asset value of the receiver by reducing our own asset value. In total there are 4 scenarios of onchain payments and 4 offchain, **each best suitable for different size of payments**
 
-# Onchain
+## Onchain transfers
 
 A user that owns anything onchain can always choose do a direct settlement broadcasting a public transaction. **This helps to avoid using a hub, has highest security and no capacity limits.** However, induces higher fee.
 
 In fact there are 4 combinations of such settlement. Standalone outputs have null in place of hubId. 
 
-1. Standalone => Standalone - traditional way to transfer money in all other blockchains. This way you transfer from onchain balance directly to someone's onchain balance. But since onchain balances are harder to spend, it's usually recommended to transfer to a channel.
+**Standalone => Standalone** - traditional way to transfer money in all other blockchains. This way you transfer from onchain balance directly to someone's onchain balance. But since onchain balances are harder to spend, it's usually recommended to transfer to a channel.
 
-2. Standalone => Channel - transfering straight into a channel of user@hub (depositing from user's side of the channel). This way the user doesn't have to manually load up their channel again and the funds are ready to use (be sent offchain).
+**Standalone => Channel** - transfering straight into a channel of user@hub (depositing from user's side of the channel). This way the user doesn't have to manually load up their channel again and the funds are ready to use (be sent offchain).
 
-3. Channel => Standalone 
+**Channel => Standalone **
 
-4. Channel => Channel - most preferred way to use onchain settlements is to withdraw money from your channel and deposit to recepient's channel right away. 
+** Channel => Channel**  - most preferred way to use onchain settlements is to withdraw money from your channel and deposit to recepient's channel right away. 
 
-# Offchain
+## Offchain transfers
 
 There are many types of sends
 
