@@ -24,6 +24,18 @@ for(var i=1;i<300;i++){
 } 
 ```
 
+Demo output:
+
+```
+95 validators require honest 64 and can tolerate up to 31 Byzantine. Must compromise 32
+96 validators require honest 65 and can tolerate up to 31 Byzantine. Must compromise 32
+97 validators require honest 65 and can tolerate up to 32 Byzantine. Must compromise 33
+98 validators require honest 66 and can tolerate up to 32 Byzantine. Must compromise 33
+99 validators require honest 67 and can tolerate up to 32 Byzantine. Must compromise 33
+100 validators require honest 67 and can tolerate up to 33 Byzantine. Must compromise 34
+101 validators require honest 68 and can tolerate up to 33 Byzantine. Must compromise 34
+```
+
 You can run this js to see what amount of validators require honest/malicious nodes to properly function. Where this `2/3` is coming from? Simple visual demo:
 
 Say there are 4 validators (we always assume each has 1 stake only). How much should we require to have a valid block?
