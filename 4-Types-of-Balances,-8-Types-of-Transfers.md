@@ -1,6 +1,6 @@
 # 4 Types Of Balances in Failsafe
 
-1. On-Chain Balance
+## On-Chain Balance
 
 **Security: Highest Possible**
 
@@ -10,7 +10,7 @@ Onchain balance cannot be taken from you under no plausible attack, period. Only
 
 Very expensive and slow to send: always requires an onchain transaction and induces high fees. Use it only for money you don't plan to spend for years. 
 
-2. Insured Balance (in channel)
+## Insured Balance (in channel)
 
 **Security: Very High** but there are few rare corner-cases when you might lose money: when you are offline for long time, the watchtowers fail to broadcast fraud proof and/or validator majority works against you. Other than that security of insured balance is equivalent to security of onchain balance.
 
@@ -18,7 +18,7 @@ Very expensive and slow to send: always requires an onchain transaction and indu
 
 Can be sent/received instantly through the hub. Requires a signature generated on your device (must be online to send)
 
-3. Uninsured Balance (in channel)
+## Uninsured Balance (in channel)
 
 **Security: Medium**. 
 
@@ -28,7 +28,7 @@ This is an extension we added to Lightning Network model - simply the ability fo
 
 Can be sent/received instantly through the hub. Requires a signature generated on your device (must be online to send)
 
-4. Custodian Balance
+## Custodian Balance
 
 **Security: Lowest Possible**
 
@@ -42,11 +42,11 @@ Our hubs **may** support custodian balance at some point just to be compatible w
 
 # 8 Types of Asset Transfers
 
-By a money transfer we mean any method to increase total asset value of the receiver by reducing our own asset value. 
+By a money transfer we mean any method to increase total asset value of the receiver by reducing our own asset value. In total there are 4 scenarios of onchain payments and 4 offchain, **each best suitable for different size of payments**
 
 # Onchain
 
-A user that owns anything onchain can always choose do a direct settlement broadcasting a public transaction. This helps to avoid using a hub, has highest security and no capacity limits.
+A user that owns anything onchain can always choose do a direct settlement broadcasting a public transaction. **This helps to avoid using a hub, has highest security and no capacity limits.** However, induces higher fee.
 
 In fact there are 4 combinations of such settlement. Standalone outputs have null in place of hubId. 
 
