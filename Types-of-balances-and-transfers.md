@@ -52,7 +52,7 @@ By a money transfer we mean any method to increase total asset value of the rece
 
 ## Onchain transfers
 
-A user that owns anything onchain can always choose do a direct settlement broadcasting a public transaction. **This helps to avoid using a hub, has highest security and no capacity limits.** However, induces higher fee.
+A user that owns anything onchain can always choose to perform a direct settlement broadcasting a public transaction. **This helps to avoid using a hub, has highest security and no capacity limits.** However, induces higher fee.
 
 In fact there are 4 combinations of such settlement. Standalone outputs have null in place of hubId. 
 
@@ -60,13 +60,13 @@ In fact there are 4 combinations of such settlement. Standalone outputs have nul
 
 **Standalone => Channel** - transfering straight into a channel of user@hub (depositing from user's side of the channel). This way the user doesn't have to manually load up their channel again and the funds are ready to use (be sent offchain).
 
-**Channel => Standalone **
+**Channel => Standalone** - withdraw from my channel with hub and send to someone's standalone. Rare usage expected, likely with someone who just prefers standalone balance.
 
-** Channel => Channel**  - most preferred way to use onchain settlements is to withdraw money from your channel and deposit to recepient's channel right away. 
+**Channel => Channel**  - **most preferred way to use onchain settlements** is to withdraw money from your channel and deposit to recepient's channel right away, in a single optimized transaction.
 
 ## Offchain transfers
 
-There are many types of sends
+Offchain sends may be unconditional (without hashlock, cheaper to service) or with hashlocks. They also can be one-off or streamed (sent in smaller chunks, like subscription. Each second, daily, weekly etc.)
 
 **Offchain unlocked** - most basic type of send. Has no hashlocks - change of delta is unconditional so the hub may simply steal the funds. Perfect for micropayments below $100
 
