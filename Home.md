@@ -1,6 +1,11 @@
 Other posts at <a href="https://medium.com/failsafe">Medium blog</a>
 
-# Diving into Fair Layer
+# TL;DR
+
+Failsafe is a combination of Tendermint + XLN scaling + Onchain Governance. 
+Layer 1 which uses Tendermint consensus with PoA flavor, layer 2 running **Extended Lightning Network** (XLN fixes liquidity/routing issues with credit lines) and with on-chain governance like in Tezos where any element of the chain can be amended. The core security principle is **everyone runs a full node** on their devices, with **cheap consumer-grade laptop with world average connection** (8MBit) being primary target. **Light clients are strictly prohibited at this point.**
+
+
 
 ## 1. Understanding the Trust Problem
 
