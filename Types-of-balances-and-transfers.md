@@ -26,7 +26,7 @@ Can be sent/received instantly through the hub. Requires a signature generated o
 
 **Security: Medium**
 
-This is an extension we added to Lightning Network model - simply the ability for delta to go beyond the capacity (insurance). Just like the insured one this balance is singed and can be enforced onchain, however if the counterparty is insolvent/compromised and there are simply no assets to return you, you might lose your money. Uninsured balance is a lot more secure than just a custodian balance thanks to enforceability - there's no way to censor **just you, its security is binary** - either the hub **stops serving all channels** and exit scams (losing on all offchain fees for years to come) or the money will be returned to you no matter what. Still, it's recommended to keep most of the money in onchain or insured balance.
+This is an extension we added to Lightning Network model - simply the ability for delta to go beyond the capacity (insurance). Just like the insured one this balance is signed and can be enforced onchain, however if the counterparty is insolvent/compromised and there are simply no assets to return you, you might lose your money. Uninsured balance is a lot more secure than just a custodian balance thanks to enforceability - there's no way to censor **just you, its security is binary** - either the hub **stops serving all channels** and exit scams (losing on all offchain fees for years to come) or the money will be returned to you no matter what. Still, it's recommended to keep most of the money in onchain or insured balance.
 
 **Usability: High** 
 
