@@ -2,7 +2,7 @@
 
 In this document we're going to propose two things: a non-opinionated Layer2 scalability technique for blockchain (**Fairlayer, the scaling concept** also known as **Extended Lightning Network**) and opinionated double-layered blockchain written in Javascript, which includes this concept out-of-box (**Fairlayer, the Mainnet**). 
 
-The main novel idea in this paper is the scaling concept, so that's what we're going to start with in the first part. In the second part we figure out the weak spots in existing PoW and PoS consensus engines, blockchain governance, methods of software distribution and even key management UI trying to find the most balanced approach to general public. 
+The main novel idea in this paper is the scaling concept, so that's what we're going to start with in the first part. In the second part we figure out the weak spots in existing PoW and PoS consensus engines, blockchain governance, methods of software distribution, batching and even key management UI trying to find the most balanced approach to general public. 
 
 To make soundness of the idea more obvious we structure the explanation in 5 incremental steps, where each starts with the problem and ends with the solution, leaving the better system than it was before. The word "blockchain" won't even be used until step 4.
 
