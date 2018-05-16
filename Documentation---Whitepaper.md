@@ -1,9 +1,19 @@
-Other posts at <a href="https://medium.com/failsafe">Medium blog</a>
+# Abstract
 
-# TL;DR
+In this document we're going to propose two things: a non-opinionated Layer2 scalability technique for blockchain (**Fairlayer, the scaling concept** also known as **Extended Lightning Network**) and opinionated double-layered blockchain written in Javascript, which includes this concept out-of-box (**Fairlayer, the Mainnet**). 
 
-Failsafe is a combination of Tendermint + XLN scaling + Onchain Governance. 
-Layer 1 which uses Tendermint consensus with PoA flavor, layer 2 running **Extended Lightning Network** (XLN fixes liquidity/routing issues with credit lines) and with on-chain governance like in Tezos where any element of the consensus or blockchain functionality can be amended/improved seamlessly without hardforks. The core security principle is **everyone runs a full node** on their devices, with **cheap consumer-grade laptop with world average connection** (8MBit) being primary target. **Light clients are strictly prohibited at this point.**
+The main novel idea in this paper is the scaling concept, so that's what we're going to start with in the first part. In the second part we figure out the weak spots in existing PoW and PoS consensus engines, blockchain governance, methods of software distribution and even key management UI trying to find the most balanced approach to general public. 
+
+To make soundness of the idea more obvious we structure the explanation in 5 incremental steps, where each starts with the problem and ends with the solution, leaving the better system than it was before. The word "blockchain" won't even be used until step 4.
+
+# 
+
+## 1. Digital signatures and balance proofs
+
+
+
+. The core security principle is **everyone runs a full node** on their devices, with **cheap consumer-grade laptop with world average connection** (8MBit) being primary target
+
 
 
 
