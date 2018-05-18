@@ -29,13 +29,19 @@ First, we increase `insurance+=amountToDeposit`, the total amount of money locke
 
 ## Delta = ondelta + offdelta
 
-After finding Lightning's commitment tx and Raiden's balance proofs approach inconvenient for rebalancing, we found a simpler approach to depositing and withdrawing both offchain and onchain.
+After finding Lightning's commitment tx and Raiden's balance proofs approach inconvenient for rebalancing, we designed  a simpler approach..
 
-Let's imagine a x-axis with `.` being 0. 
+Imagine a x-axis with `.` being 0. 
 
-Then lets draw our `insurance` equal 6 on it, starting from 0 `.======`
+Then lets draw our `insurance` equal 6 on it, starting from 0 
 
-Now let's add delta=6: `.======|`. This visual representation is fairly intuitive: everything from the left of delta separator belongs to left user, and other part to the right. So the 6 insurance `=` bricks now belong to 5, the left user.
+`.======`
+
+Now let's add delta equal 6 (| means delta). 
+ 
+`.======|`
+
+This visual representation is fairly intuitive: everything from the left of delta separator belongs to left user, and other part to the right. So the 6 insurance `=` bricks now belong to 5, the left user.
 
 Delta doesn't exist anywhere by itself, it is always implied to be sum of `ondelta` and `offdelta`. As it can appear from their names, ondelta is the one stored onchain and modified during onchain withdraws and deposits (rebalances). Offdelta is the one stored in dispute proofs and always modified offchain when you're sending payments instantly. Offdelta is revealed onchain only in case of a dispute between the parties, otherwise it's stored privately.
 
