@@ -123,7 +123,25 @@ The first element of the state is `methodMap('disputeWith')`. We always use `met
 
 The other two elements are hashlocks which we will get back to later.
 
-## Let's pay
+## Offchain Payment
+
+Now both parties know that there's collateral/insurance locked between them onchain, and user 5 can can pay up to $6 to user 7. To do a $3 offchain payment as we noted earlier we move `offdelta` which moves delta to the left and increases ownership of user 7.
+
+`.======|`
+`.===|===`
+
+Internally all payments are expressed in flush_channel and update_channel files. Flush channel finds all pending transitions and applies them on the state, then send the request of following format:
+
+```
+me.envelope(
+      methodMap('update'), // denotes that it is an update message
+      asset, // asset id we are operating with
+      ackSig,  // a signature of the state that we start from (acks previous transitions if any)
+      transitions, // 0 or more transitions: [transition type, transition args, state sig after applying]
+      debugState, // DEBUG: state we started with
+      r(ch.d.signed_state) // DEBUG:  signed state we started with
+    )
+```
 
 
 
