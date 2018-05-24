@@ -1,4 +1,4 @@
-Payment channels is a cheap and low-latency way for two users to pay each other. In this chapter we will explain the most easy-to-work-with payment channel specification "on the market", carefully optimized for atomic hashlocks, multiasset and batched rebalances.
+Payment channels is the cheapest & lowest-latency (1 HTTP request) known way to make a payment without touching the blockchain but still having the security of it. In this chapter we will explain our payment channels protocol, and how it was carefully optimized step-by-step for atomic hashlocks, multiple assets and batched rebalances.
 
 Participants commit a specific state between them to a blockchain to start a channel, then do different actions offchain sending specific proofs directly to each other. If any party cheats or becomes unresponsive, the other party can submit latest state to blockchain and gets a fair result (agreed amount of money)
 
@@ -148,6 +148,10 @@ me.envelope(
       r(ch.d.signed_state) // DEBUG:  signed state we started with
     )
 ```
+
+## Visual Playground
+
+https://codepen.io/anon/pen/wjLGgR
 
 
 
