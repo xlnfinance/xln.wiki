@@ -1,1 +1,1 @@
-<a href="https://github.com/fairlayer/fair/master/wiki">Wiki is stored in-repo</a>
+<a href="https://github.com/fairlayer/fair/tree/master/wiki">Wiki is stored in-repo</a>
